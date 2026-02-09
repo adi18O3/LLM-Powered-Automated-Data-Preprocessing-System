@@ -80,7 +80,7 @@ Multi-Agent Architecture
 
 🛠️ Installation
 1️⃣ Clone repo
-git clone https://github.com/yourusername/llm-data-analysis-agent.git
+git clone https://github.com/adi18O3/llm-data-analysis-agent.git
 cd llm-data-analysis-agent
 
 2️⃣ Create virtual environment
