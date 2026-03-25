@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🤖 LLM-Powered Automated Data Preprocessing System
 
 > **AutoEDA Pro** — An intelligent, multi-agent pipeline that automatically performs Exploratory Data Analysis (EDA), data cleaning, visualization, and generates professional AI-written reports — all from a single file upload.
